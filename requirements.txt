@@ -1,0 +1,4 @@
+requests>=2.28
+feedparser>=6.0
+python-dotenv>=1.0
+translators>=6.0
