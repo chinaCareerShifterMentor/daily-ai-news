@@ -22,4 +22,4 @@ jobs:
       - name: Run daily news
         env:
           SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
-        run: python run_daily.py
+        run: python AI_ONEfist.py
